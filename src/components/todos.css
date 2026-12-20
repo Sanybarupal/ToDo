@@ -1,0 +1,316 @@
+
+/* ==============================
+   TODOS CONTAINER
+================================ */
+
+.todos-container {
+  width: 100%;
+  max-width: 1000px;
+  margin: 0 auto;
+  padding: 25px 30px;
+  background: #ffffff;
+}
+
+/* ==============================
+   TODOS HEADER
+================================ */
+
+.todos-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 30px;
+}
+
+.todos-header h2 {
+  font-size: 28px;
+  font-weight: 700;
+  color: #292f3d;
+  margin: 0;
+}
+
+.todos-header p {
+  margin-top: 5px;
+  font-size: 13px;
+  color: #8a91a0;
+}
+
+.task-count {
+  padding: 7px 14px;
+  border-radius: 20px;
+  background: #edf2ff;
+  color: #2563eb;
+  font-size: 12px;
+  font-weight: 600;
+}
+
+/* ==============================
+   ADD TASK
+================================ */
+
+.add-task {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  width: 100%;
+  min-height: 52px;
+  padding: 7px 12px;
+  margin-bottom: 25px;
+  background: #ffffff;
+  border: 1px solid #e4e8f0;
+  border-radius: 9px;
+  transition: 0.2s ease;
+}
+
+.add-task:focus-within {
+  border-color: #2563eb;
+  box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.08);
+}
+
+.add-task input {
+  flex: 1;
+  min-width: 0;
+  height: 38px;
+  padding: 0 5px;
+  border: none;
+  outline: none;
+  background: transparent;
+  color: #292f3d;
+  font-size: 14px;
+}
+
+.add-task input::placeholder {
+  color: #a0a6b2;
+}
+
+.add-task button {
+  height: 38px;
+  padding: 0 17px;
+  border: none;
+  border-radius: 7px;
+  background: #2563eb;
+  color: #ffffff;
+  font-size: 13px;
+  font-weight: 600;
+  white-space: nowrap;
+  cursor: pointer;
+  transition: 0.2s ease;
+}
+
+.add-task button:hover {
+  background: #1d4ed8;
+}
+
+/* ==============================
+   TODO LIST
+================================ */
+
+.todo-list {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+  width: 100%;
+}
+
+/* ==============================
+   TODO ITEM
+================================ */
+
+.todo-item {
+  min-height: 55px;
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 10px 14px;
+  background: #ffffff;
+  border: 1px solid transparent;
+  border-bottom-color: #edf0f4;
+  border-radius: 7px;
+  transition: background 0.2s ease;
+}
+
+.todo-item:hover {
+  background: #f8faff;
+  border-color: #e8edf7;
+}
+
+/* ==============================
+   TODO CONTENT
+================================ */
+
+.todo-content {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  flex: 1;
+  min-width: 0;
+}
+
+.todo-content input[type="checkbox"] {
+  width: 18px;
+  height: 18px;
+  flex-shrink: 0;
+  cursor: pointer;
+  accent-color: #2563eb;
+}
+
+.todo-content span {
+  color: #343b4b;
+  font-size: 14px;
+  font-weight: 500;
+  overflow-wrap: anywhere;
+  transition: 0.2s ease;
+}
+
+/* ==============================
+   COMPLETED TASK
+================================ */
+
+.todo-item.completed .todo-content span {
+  color: #a0a6b2;
+  text-decoration: line-through;
+}
+
+/* ==============================
+   DELETE BUTTON
+================================ */
+
+.delete-btn {
+  padding: 7px 11px;
+  border: none;
+  border-radius: 6px;
+  background: transparent;
+  color: #9299a8;
+  font-size: 12px;
+  cursor: pointer;
+  opacity: 0;
+  transition: 0.2s ease;
+}
+
+.todo-item:hover .delete-btn {
+  opacity: 1;
+}
+
+.delete-btn:hover {
+  background: #feecec;
+  color: #dc2626;
+}
+
+/* ==============================
+   EMPTY MESSAGE
+================================ */
+
+.empty-message {
+  padding: 45px 15px;
+  text-align: center;
+  color: #9ca3af;
+  font-size: 14px;
+}
+
+/* ==============================
+   RESPONSIVE TABLET
+================================ */
+
+@media (max-width: 768px) {
+  .todos-container {
+    padding: 20px 16px;
+  }
+
+  .todos-header h2 {
+    font-size: 24px;
+  }
+}
+
+/* ==============================
+   RESPONSIVE MOBILE
+================================ */
+
+@media (max-width: 480px) {
+  .todos-container {
+    padding: 15px 10px;
+  }
+
+  .todos-header {
+    gap: 10px;
+    margin-bottom: 20px;
+  }
+
+  .todos-header h2 {
+    font-size: 21px;
+  }
+
+  .task-count {
+    font-size: 11px;
+    padding: 6px 10px;
+  }
+
+  .add-task {
+    gap: 5px;
+    padding: 6px;
+  }
+
+  .add-task button {
+    padding: 0 10px;
+    font-size: 12px;
+  }
+
+  .todo-item {
+    padding: 10px;
+  }
+
+  .todo-content span {
+    font-size: 13px;
+  }
+
+  .delete-btn {
+    opacity: 1;
+  }
+}
+
+
+
+
+
+.todos-title {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.todos-title h2 {
+  margin: 0;
+}
+
+.todos-search {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 0 13px;
+  height: 42px;
+  margin-bottom: 15px;
+  border: 1px solid #e5e7eb;
+  border-radius: 8px;
+  color: #8991a2;
+}
+
+.todos-search input {
+  flex: 1;
+  min-width: 0;
+  border: none;
+  outline: none;
+  background: transparent;
+  box-shadow: none;
+}
+
+.empty-message h3 {
+  color: #343b4b;
+  font-size: 16px;
+  margin-bottom: 5px;
+}
+
+.empty-message p {
+  color: #9299a8;
+  font-size: 13px;
+}
